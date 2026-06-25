@@ -47,8 +47,8 @@ This library is isomorphic and runs on React Native, with one environment
 requirement: it uses the Web Crypto `crypto.getRandomValues()` API to generate
 random id material, which React Native does not provide natively. Consumers must
 install the [`react-native-get-random-values`][] polyfill and import it
-**once**, before any `@interop/bnid` code runs (typically at the very
-top of your app entry, e.g. `index.js`):
+**once**, before any `@interop/bnid` code runs (typically at the very top of
+your app entry, e.g. `index.js`):
 
 ```sh
 npm install react-native-get-random-values

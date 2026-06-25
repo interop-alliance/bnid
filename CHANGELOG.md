@@ -1,5 +1,12 @@
 # @interop/bnid ChangeLog
 
+## 6.0.2 - TBD
+
+### Changed
+
+- Use the `node:` import prefix for Node.js builtins (`node:crypto`,
+  `node:util`) in `src/util.ts`.
+
 ## 6.0.0-6.0.1 - 2026-06-08
 
 ### Changed
