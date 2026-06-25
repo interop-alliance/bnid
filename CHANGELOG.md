@@ -1,6 +1,6 @@
 # @interop/bnid ChangeLog
 
-## 6.0.2 - TBD
+## 6.0.2 - 2026-06-25
 
 ### Changed
 
